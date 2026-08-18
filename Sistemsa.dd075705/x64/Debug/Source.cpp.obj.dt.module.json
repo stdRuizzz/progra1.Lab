@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Sistemsa.dd075705\\x64\\Debug\\Source.obj",
+            "outputs": [
+                "Sistemsa.dd075705\\x64\\Debug\\Source.cpp.obj.dt.module.json",
+                "Sistemsa.dd075705\\x64\\Debug\\Source.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

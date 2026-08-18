@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Sistemsa.dd075705\\x64\\Debug\\Empleado.obj",
+            "outputs": [
+                "Sistemsa.dd075705\\x64\\Debug\\Empleado.h.obj.dt.module.json",
+                "Sistemsa.dd075705\\x64\\Debug\\Empleado.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
